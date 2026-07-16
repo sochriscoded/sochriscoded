@@ -1,1 +1,1 @@
-Systems and Applications Engineer for business-oriented, data-intensive service.
+Systems and Business Applications Engineer dealing in data-intesive services.
