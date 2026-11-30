@@ -1,5 +1,3 @@
-Systems Engineer dealing with data-intensive and business-related systems.
+Systems Engineer dealing in data-intensive business-application system. Language Theory junkie. Lisp is supreme.
 
-Currently migrating repos to other providers.
-
-ALL ARCHIVED REPOS ARE NOW ON CODEBERG!
+Some repos are here, others are hosted on Codeberg.
